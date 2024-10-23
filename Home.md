@@ -7,11 +7,11 @@ The following Spring MultiRabbit releases are available:
 ## Supported Releases
 * `2.7.x`
 * `2.6.x`
+
+## End of Life Releases
 * `2.5.x`
 * `2.4.x`
 * `2.3.x`
-
-## End of Life Releases
 * `2.2.x`
 * `2.1.x`
 * `2.0.x`
@@ -31,14 +31,6 @@ spring-multirabbit | spring-boot-starter-amqp | spring-rabbit | jdk |
 
 
 ## Legacy SpringBoot Compatibility
-Versions that are not maintained any more:
-* `2.5.x`
-* `2.4.x`
-* `2.3.x`
-* `2.2.x`
-* `2.1.x`
-* `2.0.x`
-* `1.5.x`
 
 spring-multirabbit    | spring-boot-starter-amqp | spring-rabbit   |
 | ------------------- | ------------------------ | --------------- |
