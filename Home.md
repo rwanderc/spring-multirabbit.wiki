@@ -5,6 +5,7 @@ SpringMultiRabbit follows SpringBoot [Support Policy](https://github.com/spring-
 The following Spring MultiRabbit releases are available:
 
 ## Supported Releases
+* `2.7.x`
 * `2.6.x`
 * `2.5.x`
 * `2.4.x`
