@@ -5,6 +5,8 @@ SpringMultiRabbit follows SpringBoot [Support Policy](https://github.com/spring-
 The following Spring MultiRabbit releases are available:
 
 ## Supported Releases
+* `3.3.x`
+* `3.2.x`
 * `3.1.x`
 * `3.0.x`
 * `2.7.x`
@@ -27,12 +29,14 @@ Spring MultiRabbit depend on the following libraries from **Spring**:
 However, the different versions of these libraries might imply in incompatibilities with **spring-multirabbit**. Bellow the table of compatibilities of **spring-multirabbit** with its **Spring** dependencies:
 
 spring-multirabbit | spring-boot-starter-amqp | spring-rabbit | jdk |
-| ----- | --------------- | --------------- | --- |
-| 3.1.6 | [3.0.6, 3.0.13]  | [3.0.10, 3.0.14] | 17  |
-| 3.1.0 | [3.0.0, 3.0.5]  | [3.0.4, 3.0.10]   | 17  |
-| 3.0.1 | [3.0.0, 3.0.13]  | [3.0.0, 3.0.10] | 17  |
-| 2.7.3 | [2.7.0, 2.7.18]  | [2.4.5, 2.4.17] | 1.8 |
-| 2.6.2 | [2.6.0, 2.6.15]  | [2.4.0, 2.4.12] | 1.8 |
+| ----- | --------------- | ---------------- | --- |
+| 3.3.0 | [3.3.0, 3.3.5]  | [3.1.5, 3.1.7]   | 17  |
+| 3.2.0 | [3.2.0, 3.2.11] | [3.1.0, 3.1.7]   | 17  |
+| 3.1.6 | [3.1.6, 3.1.13] | [3.0.10, 3.0.14] | 17  |
+| 3.1.0 | [3.1.0, 3.1.5]  | [3.0.4, 3.0.10]  | 17  |
+| 3.0.1 | [3.0.0, 3.0.13] | [3.0.0, 3.0.10]  | 17  |
+| 2.7.3 | [2.7.0, 2.7.18] | [2.4.5, 2.4.17]  | 1.8 |
+| 2.6.2 | [2.6.0, 2.6.15] | [2.4.0, 2.4.12]  | 1.8 |
 
 
 ## Legacy SpringBoot Compatibility
